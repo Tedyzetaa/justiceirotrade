@@ -1,0 +1,29 @@
+# 🚨 Credenciais e Variáveis de Ambiente (CRÍTICO)
+.env
+
+# 📂 Dados Locais e Banco de Dados
+historico_trades.json
+
+# 🐍 Arquivos Compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 📦 Ambientes Virtuais
+venv/
+.venv/
+env/
+Lib/
+Scripts/
+
+# 🖥️ Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# ⚙️ Configurações de IDEs e Editores (VS Code, PyCharm, etc)
+.vscode/
+.idea/
+*.swp
+
+# 🎈 Cache do Streamlit
+.streamlit/
